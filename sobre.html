@@ -55,12 +55,9 @@ img{display:block;max-width:100%}
 .head h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.8rem,9vw,7rem);line-height:.86;letter-spacing:.02em}
 
 /* corpo: texto + retrato 360 */
-.body-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:start;padding-bottom:10vh}
-.about-text p{font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.45;letter-spacing:-.01em;max-width:34ch}
+.body-grid{display:grid;grid-template-columns:1fr;gap:60px;align-items:start;padding-bottom:10vh}
+.about-text p{font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.45;letter-spacing:-.01em;max-width:52ch}
 .about-text p + p{margin-top:26px;color:var(--slate)}
-.portrait{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:none;background:#0f1420;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.portrait .spin{position:absolute;inset:-30%;background:conic-gradient(from 0deg,#2d4a6e,#6d5f86,#c78a6d,#43607f,#2d4a6e);opacity:.5;filter:blur(24px)}
-.portrait .plab{position:relative;z-index:2;font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.75);text-align:center;line-height:2;text-transform:uppercase}
 
 /* competências — banda escura */
 .skills{background:var(--dark);color:var(--dark-ink);padding:9vh 0}
@@ -87,7 +84,6 @@ footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media(max-width:860px){
   .body-grid{grid-template-columns:1fr;gap:40px}
   .about-text p{max-width:none}
-  .portrait{max-width:360px;aspect-ratio:3/4}
   .bar nav a.link,.bar .pill{display:none}
   .bar nav{gap:16px}
   
@@ -180,7 +176,6 @@ p,li,figcaption,
       <a href="index.html" class="link">Home</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link on">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="#contacto" class="pill">Contacto ↗</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
@@ -193,7 +188,6 @@ p,li,figcaption,
   <a href="sobre.html" class="aqui">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -210,12 +204,6 @@ p,li,figcaption,
     <div class="about-text">
       <p class="rv">Sou o João, do Porto. Marketing Designer. Foi sempre uma área que me chamou a atenção, pela diversidade: web design, vídeo, o mundo das redes sociais. Tanto gosto de adaptar conteúdo à linguagem de cada marca como de fugir ao óbvio e criar algo que a faça destacar.</p>
       <p class="rv">Nos tempos livres, corro e faço crossfit, é aí que me surgem as ideias e onde ponho a cabeça em ordem. A fotografia acompanha-me quase sempre.</p>
-    </div>
-    <div class="rv">
-      <div class="portrait" id="portrait">
-        <div class="spin"></div>
-        <span class="plab">VÍDEO 360 · MEIO CORPO<br>› substituir pelo teu .mp4<br>acelera ao passar o rato</span>
-      </div>
     </div>
   </div>
 </section>
@@ -266,10 +254,6 @@ p,li,figcaption,
   <div class="wrap">
     <span class="mono rv"><span class="bull">●</span> Contacto</span>
     <div class="clist rv">
-      <a href="mailto:EMAIL@SUBSTITUIR.pt">
-        <span class="lb">Email</span>
-        <span class="vl">[o teu email] <span>↗</span></span>
-      </a>
       <a href="https://www.linkedin.com/in/joao-barbosa-0b176a158/" target="_blank" rel="noopener">
         <span class="lb">LinkedIn</span>
         <span class="vl">O meu perfil <span>↗</span></span>
@@ -289,14 +273,6 @@ p,li,figcaption,
 <script>
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
-const portrait=document.getElementById('portrait');
-if(portrait){
-  const spin=portrait.querySelector('.spin');
-  let ang=0,spd=0.25,target=0.25;
-  portrait.addEventListener('mouseenter',()=>target=2.2);
-  portrait.addEventListener('mouseleave',()=>target=0.25);
-  (function loop(){spd+=(target-spd)*0.05;ang+=spd;if(spin)spin.style.transform='rotate('+ang+'deg)';requestAnimationFrame(loop);})();
-}
 
 /* menu mobile */
 (function(){

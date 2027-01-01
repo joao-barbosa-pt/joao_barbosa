@@ -200,7 +200,6 @@ body.lbox-aberta{overflow:hidden}
       <a href="index.html" class="link">Home</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
@@ -212,7 +211,7 @@ body.lbox-aberta{overflow:hidden}
   <a href="indice.html">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
-  <div class="mfoot"><span class="mono">PT / EN</span><span class="mono">Porto, Portugal</span></div>
+  <div class="mfoot"><span class="mono">Porto, Portugal</span></div>
 </nav>
 
 <section class="phead">
@@ -261,7 +260,7 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>O kit de onboarding</h3><span class="mono">01 / 04</span></div>
+    <div class="ghead rv"><h3>O kit de onboarding</h3><span class="mono">01 / 03</span></div>
     <div class="g2 rv">
       <div class="pc a169"><img src="imagens/BuildMe_totebag.jpg" alt="Totebag Build ME"></div>
       <div class="pc a169"><img src="imagens/BuildMe_caderno.jpg" alt="Caderno Build ME"></div>
@@ -276,7 +275,7 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>Os stickers em CD</h3><span class="mono">02 / 04</span></div>
+    <div class="ghead rv"><h3>Os stickers em CD</h3><span class="mono">02 / 03</span></div>
     <div class="rv">
       <div class="pc a169"><img src="imagens/BuildMe_stickers.jpg" alt="Stickers em formato de CD com capa"></div>
     </div>
@@ -286,23 +285,11 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>Apresentação</h3><span class="mono">03 / 04</span></div>
+    <div class="ghead rv"><h3>Apresentação</h3><span class="mono">03 / 03</span></div>
     <div class="rv">
       <div class="pc a169"><img src="imagens/BuildMe_apresentacao.jpg" alt="Apresentação do programa"></div>
     </div>
     <div class="cap">Os 12 meses em três fases, com o gradiente a acompanhar o percurso</div>
-  </div>
-</section>
-
-<section class="group">
-  <div class="wrap">
-    <div class="ghead rv"><h3>O site</h3><span class="mono">04 / 04</span></div>
-    <div class="g3 rv">
-      <div class="pc a43 ph"><span>site<br>página inicial</span></div>
-      <div class="pc a43 ph"><span>site<br>o programa</span></div>
-      <div class="pc a43 ph"><span>site<br>candidaturas</span></div>
-    </div>
-    <div class="cap">buildme.cjr-renewables.com</div>
   </div>
 </section>
 
@@ -316,11 +303,18 @@ body.lbox-aberta{overflow:hidden}
 <div class="wrap">
   <div class="nextnav">
     <a href="green-venture.html">← Green Venture</a>
-    <a href="cjr-care.html" style="text-align:right">
+    <a href="palma.html" style="text-align:right">
       <span class="mono" style="display:block;margin-bottom:6px">Projeto seguinte</span>
-      <span class="next">CJR Care →</span>
+      <span class="next">Palma →</span>
     </a>
   </div>
+<div class="lbox" id="lbox">
+  <button class="fechar" aria-label="Fechar">✕</button>
+  <img class="alvo" id="lbox-img" alt="">
+  <video class="alvo" id="lbox-video" autoplay loop muted playsinline style="display:none"></video>
+  <div class="legenda" id="lbox-cap"></div>
+</div>
+
 <script>
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -5% 0px'});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
@@ -329,6 +323,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';

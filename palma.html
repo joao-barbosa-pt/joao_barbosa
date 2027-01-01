@@ -207,7 +207,6 @@ body.lbox-aberta{overflow:hidden}
       <a href="index.html" class="link">Home</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
@@ -220,7 +219,6 @@ body.lbox-aberta{overflow:hidden}
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -228,7 +226,7 @@ body.lbox-aberta{overflow:hidden}
 <section class="phead">
   <div class="wrap">
     <div class="top rv">
-      <span class="num">Nº003</span>
+      <span class="num">Nº004</span>
       <span class="mono">Palma · Identidade</span>
     </div>
     <h1 class="rv">Palma</h1>
@@ -325,8 +323,6 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a43"><img src="imagens/Palma_Mockup_Formacao.jpg" alt="Material de formação — diploma e manual"></div>
       <div class="pc a43"><img src="imagens/Palma_Mockup_Precario.jpg" alt="Preçário"></div>
     </div>
-      
-    </div>
     <div class="cap">Cartão, voucher, preçário e o material da formação. Desenhar para quem ensina, não só para quem vende</div>
   </div>
 </section>
@@ -340,7 +336,7 @@ body.lbox-aberta{overflow:hidden}
 
 <div class="wrap">
   <div class="nextnav">
-    <a href="green-venture.html">← Green Venture</a>
+    <a href="buildme.html">← Build ME</a>
     <a href="cjr-care.html" style="text-align:right">
       <span class="mono" style="display:block;margin-bottom:6px">Projeto seguinte</span>
       <span class="next">CJR Care →</span>
@@ -385,6 +381,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';

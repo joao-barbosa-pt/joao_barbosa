@@ -218,7 +218,6 @@ body.lbox-aberta{overflow:hidden}
       <a href="index.html" class="link">Home</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
@@ -231,7 +230,6 @@ body.lbox-aberta{overflow:hidden}
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -239,7 +237,7 @@ body.lbox-aberta{overflow:hidden}
 <section class="phead">
   <div class="wrap">
     <div class="top rv">
-      <span class="num">Nº004</span>
+      <span class="num">Nº005</span>
       <span class="mono">CJR Group · Naming, identidade e web</span>
     </div>
     <h1 class="rv">CJR Care</h1>
@@ -278,7 +276,7 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>As três cores</h3><span class="mono">01 / 04</span></div>
+    <div class="ghead rv"><h3>As três cores</h3><span class="mono">01 / 03</span></div>
     <div class="pal rv">
       <div class="sw" style="background:#FBBA18"><b>#FBBA18</b><span>Amarelo</span></div>
       <div class="sw" style="background:#1258A1"><b>#1258A1</b><span>Azul</span></div>
@@ -290,7 +288,7 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>O logótipo</h3><span class="mono">02 / 04</span></div>
+    <div class="ghead rv"><h3>O logótipo</h3><span class="mono">02 / 03</span></div>
     <div class="g3 rv">
       <div class="pc a43"><img src="imagens/Care_logo_construcao.jpg" alt="Construção do logótipo"></div>
       <div class="pc a43"><img src="imagens/Care_social-media-post.jpg" alt="Post para redes sociais"></div>
@@ -302,7 +300,7 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>O site</h3><span class="mono">03 / 04</span></div>
+    <div class="ghead rv"><h3>O site</h3><span class="mono">03 / 03</span></div>
     <div class="rv">
       <div class="pc a169"><video src="imagens/Care_website.mp4" autoplay loop muted playsinline></video></div>
     </div>
@@ -311,17 +309,6 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a43"><img src="imagens/Care_Mockup_web_phone.jpg" alt="Site em telemóvel"></div>
     </div>
     <div class="cap">Construído em Webflow, com o que é o programa, a quem se destina e como concorrer</div>
-  </div>
-</section>
-
-<section class="group">
-  <div class="wrap">
-    <div class="ghead rv"><h3>As associações apoiadas</h3><span class="mono">04 / 04</span></div>
-    <div class="g2 rv">
-      <div class="pc a169"><span>fotografia<br>entrega do apoio<br>› a receber</span></div>
-      <div class="pc a169"><span>fotografia<br>associação apoiada<br>› a receber</span></div>
-    </div>
-    <div class="cap">A parte que interessa</div>
   </div>
 </section>
 
@@ -379,6 +366,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';
