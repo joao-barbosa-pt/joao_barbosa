@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Palma — João Barbosa</title>
-  <meta name="description" content="Portfolio de João Barbosa, Marketing Designer no Porto: design gráfico, vídeo, web e redes sociais.">
+<title>Palma: identidade de estúdio de unhas | João Barbosa</title>
+  <meta name="description" content="Logótipo, sinalética, cartões e materiais de formação para um estúdio de unhas de gel.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 .bar nav a.link:hover{color:var(--ink)}
 .pill{border:1px solid var(--accent);color:var(--accent)!important;border-radius:100px;padding:8px 16px;font-family:"Space Mono",monospace;font-size:12px;transition:.25s var(--ease)}
 .pill:hover{background:var(--accent);color:#fff!important}
-.langtog{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
+.langtog{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
 .langtog b{color:var(--ink)}
 
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
@@ -53,6 +53,7 @@ img{display:block;max-width:100%}
 .phead .top{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
 .phead .num{font-family:"Space Mono",monospace;font-size:13px;color:var(--accent);font-weight:700}
 .phead h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.4rem,7vw,5.4rem);line-height:.9;letter-spacing:.01em;margin:14px 0 0}
+.resumo{margin-top:26px;max-width:44ch;font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;color:var(--slate);text-wrap:pretty}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;padding:44px 0 34px;border-top:1px solid var(--line);margin-top:44px}
 .meta div p{margin-top:6px;font-size:.98rem}
 
@@ -70,6 +71,7 @@ img{display:block;max-width:100%}
 .case-text{display:grid;grid-template-columns:200px 1fr;gap:48px;padding:8vh 0 2vh}
 .case-text h2{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:400;padding-top:8px}
 .case-text p{font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;max-width:40ch}
+.case-text p + p{margin-top:18px}
 .case-text + .case-text{padding-top:4vh}
 
 .group{padding:7vh 0 0}
@@ -181,7 +183,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== AUDITORIA MOBILE: alvos de toque e legibilidade ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts,.pill{min-height:44px;display:inline-flex;align-items:center}
@@ -204,17 +206,18 @@ body.lbox-aberta{overflow:hidden}
   <div class="row">
     <a href="index.html" class="logo" title="Voltar ao início">JOÃO_BARBOSA<b>●</b></a>
     <nav>
-      <a href="index.html" class="link">Home</a>
+      <a href="index.html" class="link">Início</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
+      <a class="langtog" href="en/palma.html" hreflang="en" lang="en" aria-label="English version"><b>PT</b>/EN</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
   </div>
 </header>
 
 <nav class="mnav" id="mnav">
-  <a href="index.html">Home</a>
+  <a href="index.html">Início</a>
   <a href="indice.html">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
@@ -230,11 +233,12 @@ body.lbox-aberta{overflow:hidden}
       <span class="mono">Palma · Identidade</span>
     </div>
     <h1 class="rv">Palma</h1>
+    <p class="resumo rv">Identidade de um estúdio de unhas de gel e formação, do logótipo à loja.</p>
     <div class="meta rv">
       <div><span class="mono">Cliente</span><p>Palma</p></div>
       <div><span class="mono">Setor</span><p>Unhas de gel e formação</p></div>
-      <div><span class="mono">O que fiz</span><p>Identidade, impressos, redes</p></div>
-      <div><span class="mono">Estado</span><p>Em uso, marca em expansão</p></div>
+      <div><span class="mono">O que fiz</span><p>Identidade, impressos, materiais de formação</p></div>
+      <div><span class="mono">Estado</span><p>Em uso</p></div>
     </div>
   </div>
 </section>
@@ -265,18 +269,22 @@ body.lbox-aberta{overflow:hidden}
   </g>
 </svg></div>
     </div>
-    <div class="cap">O logótipo: a palmeira desenhada dentro do P</div>
+    <div class="cap">Logótipo com a palmeira na haste do P</div>
   </div>
 </section>
 
 <div class="wrap">
   <div class="case-text rv">
     <h2>Contexto</h2>
-    <p>A Palma não existia. Havia um negócio de unhas de gel que cresceu depressa e uma dona que decidiu abrir loja nova, desta vez com uma identidade a sério. O nome já era dela; o resto estava por fazer.</p>
+    <div><p>A proprietária ia abrir uma loja nova e já tinha escolhido o nome. Faltava a identidade para o espaço, os impressos e a formação.</p></div>
   </div>
   <div class="case-text rv">
-    <h2>A decisão</h2>
-    <p>O logótipo é a palavra Palma com uma palmeira desenhada dentro do P. Podia ter ficado por aí, mas a palmeira era boa demais para viver só no logótipo: tirei-a de lá e transformei-a no elemento de fundo do sistema inteiro.</p>
+    <h2>Desafio</h2>
+    <div><p>Criar uma marca que servisse dois públicos: as clientes do estúdio e as alunas dos cursos.</p></div>
+  </div>
+  <div class="case-text rv">
+    <h2>Solução</h2>
+    <div><p>Desenhei uma palmeira que forma a haste do P. Usada em separado, torna-se o padrão de fundo do preçário, do voucher e dos materiais de formação.</p><p>A paleta junta castanhos claros e tons neutros, próximos dos materiais da loja.</p></div>
   </div>
 </div>
 
@@ -291,7 +299,7 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a45"><span class="real">peça real</span><img src="imagens/Palma_img1_real.jpeg" alt="O espaço da loja"></div>
       <div class="pc a45"><span class="real">peça real</span><img src="imagens/Palma_img3_real.jpeg" alt="Cartão de visita em detalhe"></div>
     </div>
-    <div class="cap">A palmeira dentro do P, em relevo na parede, e o cartão no balcão</div>
+    <div class="cap">O logótipo em relevo na parede e o cartão no balcão</div>
   </div>
 </section>
 
@@ -303,7 +311,7 @@ body.lbox-aberta{overflow:hidden}
       <div class="sw" style="background:var(--pa-lt)"><span style="color:#fff">#B5A58F</span></div>
       <div class="sw" style="background:var(--pa-cream)"><span style="color:#8B8070">#F4F2EF</span></div>
     </div>
-    <div class="cap">Nudes e castanhos, com o taupe a fazer o trabalho todo</div>
+    <div class="cap">Castanhos claros e tons neutros</div>
   </div>
 </section>
 
@@ -323,14 +331,14 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a43"><img src="imagens/Palma_Mockup_Formacao.jpg" alt="Material de formação — diploma e manual"></div>
       <div class="pc a43"><img src="imagens/Palma_Mockup_Precario.jpg" alt="Preçário"></div>
     </div>
-    <div class="cap">Cartão, voucher, preçário e o material da formação. Desenhar para quem ensina, não só para quem vende</div>
+    <div class="cap">Cartão, voucher, preçário e materiais de formação</div>
   </div>
 </section>
 
 <section class="closing">
   <div class="wrap rv">
-    <span class="mono"><span class="aqui">●</span> O que ficou</span>
-    <p>Continua a ser usado e a marca continua a crescer. A identidade foi feita para uma loja e já vai a caminho de servir mais do que uma.</p>
+    <span class="mono"><span class="aqui">●</span> Resultado</span>
+    <p>A marca está na parede da loja, no balcão e nos materiais dos cursos.</p>
   </div>
 </section>
 
@@ -345,7 +353,7 @@ body.lbox-aberta{overflow:hidden}
 
 <footer>
   <div class="wrap row">
-    <span class="mono"><span class="bull">●</span> João Barbosa — Porto, Portugal</span>
+    <span class="mono"><span class="bull">●</span> João Barbosa · Porto, Portugal</span>
     <span class="mono">Marketing Designer</span>
   </div>
 </footer>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Build ME — João Barbosa</title>
-  <meta name="description" content="Portfolio de João Barbosa, Marketing Designer no Porto: design gráfico, vídeo, web e redes sociais.">
+<title>Build ME: identidade e kit de trainees | João Barbosa</title>
+  <meta name="description" content="Logótipo, kit de boas-vindas e apresentação para um programa de trainees de 12 meses.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 .bar nav a.link:hover{color:var(--ink)}
 .pill{border:1px solid var(--accent);color:var(--accent)!important;border-radius:100px;padding:8px 16px;font-family:"Space Mono",monospace;font-size:12px;transition:.25s var(--ease)}
 .pill:hover{background:var(--accent);color:#fff!important}
-.langtog{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
+.langtog{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
 .langtog b{color:var(--ink)}
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
 .rv.in{opacity:1;transform:none}
@@ -52,6 +52,7 @@ img{display:block;max-width:100%}
 .phead .top{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
 .phead .num{font-family:"Space Mono",monospace;font-size:13px;color:var(--accent);font-weight:700}
 .phead h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.4rem,7vw,5.4rem);line-height:.9;letter-spacing:.01em;margin:14px 0 0}
+.resumo{margin-top:26px;max-width:44ch;font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;color:var(--slate);text-wrap:pretty}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;padding:44px 0 34px;border-top:1px solid var(--line);margin-top:44px}
 .meta div p{margin-top:6px;font-size:.98rem}
 .warn{background:#FFF4E5;border:1px solid #F0D9B5;border-radius:var(--r);padding:16px 20px;margin:0 0 26px;font-family:"Space Mono",monospace;font-size:11px;line-height:1.9;color:#7A5B2E;letter-spacing:.03em}
@@ -66,6 +67,7 @@ img{display:block;max-width:100%}
 .case-text{display:grid;grid-template-columns:200px 1fr;gap:48px;padding:8vh 0 2vh}
 .case-text h2{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:400;padding-top:8px}
 .case-text p{font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;max-width:40ch}
+.case-text p + p{margin-top:18px}
 .case-text + .case-text{padding-top:4vh}
 
 .group{padding:7vh 0 0}
@@ -174,7 +176,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== AUDITORIA MOBILE: alvos de toque e legibilidade ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts,.pill{min-height:44px;display:inline-flex;align-items:center}
@@ -197,17 +199,18 @@ body.lbox-aberta{overflow:hidden}
   <div class="row">
     <a href="index.html" class="logo" title="Voltar ao início">JOÃO_BARBOSA<b>●</b></a>
     <nav>
-      <a href="index.html" class="link">Home</a>
+      <a href="index.html" class="link">Início</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
+      <a class="langtog" href="en/buildme.html" hreflang="en" lang="en" aria-label="English version"><b>PT</b>/EN</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
   </div>
 </header>
 
 <nav class="mnav" id="mnav">
-  <a href="index.html">Home</a>
+  <a href="index.html">Início</a>
   <a href="indice.html">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
@@ -221,11 +224,12 @@ body.lbox-aberta{overflow:hidden}
       <span class="mono">CJR Renewables · Identidade e kit</span>
     </div>
     <h1 class="rv">Build ME</h1>
+    <p class="resumo rv">Identidade, kit de boas-vindas e apresentação do programa de trainees da CJR Renewables.</p>
     <div class="meta rv">
       <div><span class="mono">Cliente</span><p>CJR Renewables</p></div>
       <div><span class="mono">O que é</span><p>Programa de trainees, 12 meses</p></div>
-      <div><span class="mono">O que fiz</span><p>Identidade, kit de onboarding, apresentação</p></div>
-      <div><span class="mono">Estado</span><p>Arranca este mês</p></div>
+      <div><span class="mono">O que fiz</span><p>Identidade, kit de boas-vindas, apresentação</p></div>
+      <div><span class="mono">Para quem</span><p>Recém-licenciados até aos 30 anos</p></div>
     </div>
   </div>
 </section>
@@ -235,32 +239,28 @@ body.lbox-aberta{overflow:hidden}
 <section>
   <div class="wrap rv">
     <div class="opener"><img src="imagens/BuildMe_logo.jpg" alt="Logótipo Build ME" style="width:100%;height:100%;object-fit:cover"></div>
-    <div class="cap">O logótipo: Build em grotesca, ME manuscrito</div>
+    <div class="cap">Logótipo do programa</div>
   </div>
 </section>
 
 <div class="wrap">
   <div class="case-text rv">
     <h2>Contexto</h2>
-    <p>A CJR Renewables abriu um programa de trainees: 12 meses para quem acabou o curso, com formação, rotação por áreas, projeto final e hipótese de ficar. O nome já estava decidido. Faltava-lhe cara.</p>
+    <div><p>O Build ME dura 12 meses e destina-se a recém-licenciados até aos 30 anos. Inclui formação, rotação por áreas e um projeto final. Quando cheguei ao projeto, o nome já estava definido.</p></div>
   </div>
   <div class="case-text rv">
-    <h2>O problema</h2>
-    <p>É um programa para gente até aos 30 anos, muita dela no primeiro emprego. Se a identidade falasse como o resto da comunicação da empresa, ninguém se reconhecia nela.</p>
+    <h2>Desafio</h2>
+    <div><p>Falar com quem está a começar a carreira num tom mais próximo do que o institucional, sem perder a ligação à empresa.</p></div>
   </div>
   <div class="case-text rv">
-    <h2>A decisão</h2>
-    <p>Trabalhei o nome como imagem: dei curvas ao ME, para o logótipo ter algo de humano em vez do rigor habitual. E usei gradiente, como no Annual Meeting, mas outro. Este pertence ao programa, não à empresa.</p>
-  </div>
-  <div class="case-text rv">
-    <h2>A parte de que mais gosto</h2>
-    <p>Fiz stickers em formato de disco, dentro de uma capa de CD, com Side A e Side B como um alinhamento de álbum. Frases como <b>anti-social but solar-powered</b> ou <b>cool trainees club</b>. Numa empresa de energias renováveis, ninguém está à espera de abrir um CD no primeiro dia.</p>
+    <h2>Solução</h2>
+    <div><p>No logótipo, «Build» tem letras sólidas e «ME» tem um traço manuscrito, que o torna mais humano. O gradiente é próprio do programa.</p><p>O kit inclui saco, caderno, caneta e credencial. A peça central é um conjunto de nove stickers em formato de disco, numa capa de CD com lado A e lado B.</p></div>
   </div>
 </div>
 
 <section class="group">
   <div class="wrap">
-    <div class="ghead rv"><h3>O kit de onboarding</h3><span class="mono">01 / 03</span></div>
+    <div class="ghead rv"><h3>O kit de boas-vindas</h3><span class="mono">01 / 03</span></div>
     <div class="g2 rv">
       <div class="pc a169"><img src="imagens/BuildMe_totebag.jpg" alt="Totebag Build ME"></div>
       <div class="pc a169"><img src="imagens/BuildMe_caderno.jpg" alt="Caderno Build ME"></div>
@@ -269,7 +269,7 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a169"><img src="imagens/BuildMe_caneta.jpg" alt="Caneta Build ME"></div>
       <div class="pc a169"><img src="imagens/BuildMe_badge.jpg" alt="Badge de identificação"></div>
     </div>
-    <div class="cap">Totebag, caderno, caneta e badge, o que a pessoa leva no primeiro dia</div>
+    <div class="cap">Saco, caderno, caneta e credencial</div>
   </div>
 </section>
 
@@ -279,7 +279,7 @@ body.lbox-aberta{overflow:hidden}
     <div class="rv">
       <div class="pc a169"><img src="imagens/BuildMe_stickers.jpg" alt="Stickers em formato de CD com capa"></div>
     </div>
-    <div class="cap">Nove stickers num disco, dentro de uma capa de CD, com Side A e Side B</div>
+    <div class="cap">Nove stickers em formato de disco, com capa de CD</div>
   </div>
 </section>
 
@@ -289,14 +289,14 @@ body.lbox-aberta{overflow:hidden}
     <div class="rv">
       <div class="pc a169"><img src="imagens/BuildMe_apresentacao.jpg" alt="Apresentação do programa"></div>
     </div>
-    <div class="cap">Os 12 meses em três fases, com o gradiente a acompanhar o percurso</div>
+    <div class="cap">Os 12 meses do programa em três fases</div>
   </div>
 </section>
 
 <section class="closing">
   <div class="wrap rv">
-    <span class="mono"><span style="color:var(--accent)">●</span> O que ficou</span>
-    <p>O site está no ar, as peças estão impressas, e a primeira edição arranca este mês.</p>
+    <span class="mono"><span style="color:var(--accent)">●</span> Resultado</span>
+    <p>As peças foram impressas e o site do programa está no ar.</p>
   </div>
 </section>
 
