@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projetos — João Barbosa</title>
-  <meta name="description" content="Portfolio de João Barbosa, Marketing Designer no Porto: design gráfico, vídeo, web e redes sociais.">
+<title>Projetos | João Barbosa</title>
+  <meta name="description" content="Sete projetos de identidade visual, eventos, impressos e web.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -41,7 +41,7 @@ img{display:block;max-width:100%}
 .bar nav a.link:hover,.bar nav a.link.on{color:var(--ink)}
 .pill{border:1px solid var(--accent);color:var(--accent)!important;border-radius:100px;padding:8px 16px;font-family:"Space Mono",monospace;font-size:12px;transition:.25s var(--ease)}
 .pill:hover{background:var(--accent);color:#fff!important}
-.langtog{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
+.langtog{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
 .langtog b{color:var(--ink)}
 
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
@@ -233,7 +233,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== AUDITORIA MOBILE: alvos de toque e legibilidade ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts,.pill{min-height:44px;display:inline-flex;align-items:center}
@@ -257,23 +257,22 @@ body.lbox-aberta{overflow:hidden}
   <div class="row">
     <a href="index.html" class="logo" title="Voltar ao início">JOÃO_BARBOSA<b>●</b></a>
     <nav>
-      <a href="index.html" class="link">Home</a>
+      <a href="index.html" class="link">Início</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
+      <a class="langtog" href="en/indice.html" hreflang="en" lang="en" aria-label="English version"><b>PT</b>/EN</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
   </div>
 </header>
 
 <nav class="mnav" id="mnav">
-  <a href="index.html">Home</a>
+  <a href="index.html">Início</a>
   <a href="indice.html" class="aqui">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -282,7 +281,7 @@ body.lbox-aberta{overflow:hidden}
   <div class="wrap">
     <span class="mono rv"><span class="bull">●</span> Índice</span>
     <h1 class="rv">Todo o<br>trabalho</h1>
-    <p class="sub rv">Todos os projetos em destaque.</p>
+    <p class="sub rv">Sete projetos de identidade, eventos, impressos e web.</p>
   </div>
 </section>
 
@@ -351,70 +350,30 @@ body.lbox-aberta{overflow:hidden}
             <span class="n">Nº006</span>
             <span class="nm">GV Summit</span>
             <span class="cat">Identidade de evento</span>
-            <span class="yr">Setembro 2026</span>
+            <span class="yr">2026</span>
           </div>
           <span class="act">Ver projeto <span class="arw">↗</span></span>
         </div>
       </a>
-      <a href="sites.html" class="strip link">
+      <a href="intranet.html" class="strip link">
         <div class="face">
           <div class="top">
             <span class="n">Nº007</span>
-            <span class="nm">Sites &amp; landing pages</span>
-            <span class="cat">Web design</span>
-            <span class="yr">2025 — 2026</span>
+            <span class="nm">Intranet</span>
+            <span class="cat">SharePoint · Web</span>
+            <span class="yr"></span>
           </div>
           <span class="act">Ver projeto <span class="arw">↗</span></span>
         </div>
       </a>
 
-    </div>
-  </div>
-</section>
-
-<!-- POSTS -->
-<section class="posts" id="posts">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2>Posts &amp; conteúdo</h2>
-      <span class="mono">Instagram · LinkedIn</span>
-    </div>
-    <div class="pgrid">
-      <div class="post rv" tabindex="0" data-car><span class="kind">carrossel</span>
-        <div class="car"><div class="sl"><span class="lb">peça 1/4</span></div><div class="sl"><span class="lb">peça 2/4</span></div><div class="sl"><span class="lb">peça 3/4</span></div><div class="sl"><span class="lb">peça 4/4</span></div></div>
-        <div class="nav"><button class="prev" aria-label="Anterior">‹</button><button class="next" aria-label="Seguinte">›</button></div>
-        <div class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div>
-        <div class="ov"><span>Carrossel</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">vídeo</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Vídeo</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">post</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Post</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">banner</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Banner</span><b>Newsletter</b></div></div>
-      <div class="post rv" tabindex="0" data-car><span class="kind">carrossel</span>
-        <div class="car"><div class="sl"><span class="lb">peça 1/3</span></div><div class="sl"><span class="lb">peça 2/3</span></div><div class="sl"><span class="lb">peça 3/3</span></div></div>
-        <div class="nav"><button class="prev" aria-label="Anterior">‹</button><button class="next" aria-label="Seguinte">›</button></div>
-        <div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div>
-        <div class="ov"><span>Carrossel</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">vídeo</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Vídeo</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">stories</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Stories</span><b>[nome da marca]</b></div></div>
-      <div class="post rv" tabindex="0"><span class="kind">banner</span>
-        <div class="art"><span class="lb">peça 4:5</span></div>
-        <div class="ov"><span>Banner</span><b>Email interno</b></div></div>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap row">
-    <span class="mono"><span class="bull">●</span> João Barbosa — Porto, Portugal</span>
+    <span class="mono"><span class="bull">●</span> João Barbosa · Porto, Portugal</span>
     <span class="mono">Marketing Designer</span>
   </div>
 </footer>
@@ -485,6 +444,7 @@ document.querySelectorAll('.post[data-car]').forEach(p=>{
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';

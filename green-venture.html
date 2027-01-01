@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Green Venture — João Barbosa</title>
-  <meta name="description" content="Portfolio de João Barbosa, Marketing Designer no Porto: design gráfico, vídeo, web e redes sociais.">
+<title>Green Venture: cinco marcas de energia | João Barbosa</title>
+  <meta name="description" content="Sistema de marca para cinco empresas de energia em Moçambique.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -43,7 +43,7 @@ img{display:block;max-width:100%}
 .bar nav a.link:hover{color:var(--ink)}
 .pill{border:1px solid var(--accent);color:var(--accent)!important;border-radius:100px;padding:8px 16px;font-family:"Space Mono",monospace;font-size:12px;transition:.25s var(--ease)}
 .pill:hover{background:var(--accent);color:#fff!important}
-.langtog{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
+.langtog{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:var(--slate)}
 .langtog b{color:var(--ink)}
 
 .rv{opacity:0;transform:translateY(20px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
@@ -53,6 +53,7 @@ img{display:block;max-width:100%}
 .phead .top{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
 .phead .num{font-family:"Space Mono",monospace;font-size:13px;color:var(--accent);font-weight:700}
 .phead h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.2rem,6.4vw,5rem);line-height:.9;letter-spacing:.01em;margin:14px 0 0;max-width:18ch}
+.resumo{margin-top:26px;max-width:44ch;font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;color:var(--slate);text-wrap:pretty}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;padding:44px 0 34px;border-top:1px solid var(--line);margin-top:44px}
 .meta div p{margin-top:6px;font-size:.98rem}
 
@@ -105,6 +106,7 @@ img{display:block;max-width:100%}
 .case-text{display:grid;grid-template-columns:200px 1fr;gap:48px;padding:8vh 0 2vh}
 .case-text h2{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:400;padding-top:8px}
 .case-text p{font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.45;letter-spacing:-.01em;max-width:40ch}
+.case-text p + p{margin-top:18px}
 .case-text + .case-text{padding-top:4vh}
 
 .group{padding:7vh 0 0}
@@ -194,6 +196,7 @@ p,li,figcaption,
 .logocard img{width:100%;max-height:58%;object-fit:contain}
 .logocard .nm{font-family:"Space Mono",monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);text-align:center;line-height:1.9}
 @media(max-width:860px){.logos{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.logos{gap:10px;padding:14px}.logocard{aspect-ratio:auto;min-height:128px;padding:16px 12px;gap:10px}.logocard img{height:52px;max-height:none}.logocard .nm{letter-spacing:.02em;line-height:1.45}}
 
 /* ===== AMPLIAR IMAGENS ===== */
 .pc img,.pc video,.real img,.real video,.logocard img{cursor:zoom-in}
@@ -217,7 +220,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== AUDITORIA MOBILE: alvos de toque e legibilidade ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts,.pill{min-height:44px;display:inline-flex;align-items:center}
@@ -241,23 +244,22 @@ body.lbox-aberta{overflow:hidden}
   <div class="row">
     <a href="index.html" class="logo" title="Voltar ao início">JOÃO_BARBOSA<b>●</b></a>
     <nav>
-      <a href="index.html" class="link">Home</a>
+      <a href="index.html" class="link">Início</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
       <a href="index.html#contacto" class="pill">Contacto ↗</a>
+      <a class="langtog" href="en/green-venture.html" hreflang="en" lang="en" aria-label="English version"><b>PT</b>/EN</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
   </div>
 </header>
 
 <nav class="mnav" id="mnav">
-  <a href="index.html">Home</a>
+  <a href="index.html">Início</a>
   <a href="indice.html">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -268,12 +270,13 @@ body.lbox-aberta{overflow:hidden}
       <span class="num">Nº002</span>
       <span class="mono">Green Venture · Sistema de marca</span>
     </div>
-    <h1 class="rv">Cinco marcas,<br>uma casa</h1>
+    <h1 class="rv">Cinco marcas,<br>um sistema</h1>
+    <p class="resumo rv">Identidade e aplicações impressas para cinco empresas de energia em Moçambique.</p>
     <div class="meta rv">
       <div><span class="mono">Cliente</span><p>Green Venture</p></div>
       <div><span class="mono">Onde</span><p>Moçambique</p></div>
-      <div><span class="mono">O que fiz</span><p>Identidade, sistema, copy</p></div>
-      <div><span class="mono">Estado</span><p>Fechado e entregue</p></div>
+      <div><span class="mono">O que fiz</span><p>Identidade, sistema, impressos</p></div>
+      <div><span class="mono">Estado</span><p>Entregue</p></div>
     </div>
   </div>
 </section>
@@ -283,8 +286,8 @@ body.lbox-aberta{overflow:hidden}
 <!-- ABERTURA: A FAMÍLIA -->
 <section>
   <div class="wrap rv">
-    <div class="logos"><div class="logocard"><img src="imagens/GV_Logo_Buzi-Companhia-solar.svg" alt="Central Solar do Buzi"><span class="nm">Central Solar do Buzi</span></div><div class="logocard"><img src="imagens/GV_Logo_Companhia-Solar-Chokwe.svg" alt="Companhia Solar do Chokwé"><span class="nm">Companhia Solar do Chokwé</span></div><div class="logocard"><img src="imagens/GV_Logo_Termoeletrica-Chokwe.svg" alt="Central Termoelétrica do Chokwé"><span class="nm">Central Termoelétrica do Chokwé</span></div><div class="logocard"><img src="imagens/Logo-EnerManica.png" alt="EnerManica"><span class="nm">EnerManica</span></div><div class="logocard"><img src="imagens/EnerNamialo.png" alt="EnerNamialo"><span class="nm">EnerNamialo</span></div></div></div>
-    <div class="cap">As cinco marcas lado a lado, desenhos diferentes, mesma família</div>
+    <div class="logos"><div class="logocard"><img src="imagens/GV_Logo_Buzi-Companhia-solar.svg" alt="Central Solar do Buzi"><span class="nm">Central Solar do Buzi</span></div><div class="logocard"><img src="imagens/GV_Logo_Companhia-Solar-Chokwe.svg" alt="Companhia Solar do Chokwé"><span class="nm">Companhia Solar do Chokwé</span></div><div class="logocard"><img src="imagens/GV_Logo_Termoeletrica-Chokwe.svg" alt="Central Termoelétrica do Chokwé"><span class="nm">Central Termoelétrica do Chokwé</span></div><div class="logocard"><img src="imagens/Logo-EnerManica.png" alt="EnerManica"><span class="nm">EnerManica</span></div><div class="logocard"><img src="imagens/EnerNamialo.png" alt="EnerNamialo"><span class="nm">EnerNamialo</span></div></div>
+    <div class="cap">As cinco marcas lado a lado</div>
   </div>
 </section>
 
@@ -292,15 +295,15 @@ body.lbox-aberta{overflow:hidden}
 <div class="wrap">
   <div class="case-text rv">
     <h2>Contexto</h2>
-    <p>A Green Venture vai abrir cinco empresas em Moçambique, solares e termoelétricas, cada uma com o seu nome e a sua localização. Todas tinham de funcionar sozinhas e, ao mesmo tempo, deixar perceber de onde vinham.</p>
+    <div><p>A Green Venture preparava a abertura de cinco empresas de energia em Moçambique. Cada uma precisava de marca própria, com uma ligação visível à casa-mãe.</p></div>
   </div>
   <div class="case-text rv">
-    <h2>O problema</h2>
-    <p>Cinco logótipos diferentes é fácil. Cinco logótipos que se leiam como família, sem serem o mesmo desenho repetido, é outra coisa. E havia ainda a casa-mãe: seja qual fosse a solução, tinha de continuar a parecer Green Venture.</p>
+    <h2>Desafio</h2>
+    <div><p>Dar a cada marca um símbolo reconhecível e manter o conjunto coerente.</p></div>
   </div>
   <div class="case-text rv">
-    <h2>A decisão</h2>
-    <p>Adaptei cada logótipo ao nome e ao tipo de energia: a estrela solar do Buzi, as barras da termoelétrica, os paralelogramos das duas Ener. O que as une é o gradiente verde-azul, que passa por todas. A termoelétrica troca o azul pelo roxo, porque não é solar.</p>
+    <h2>Solução</h2>
+    <div><p>Cada símbolo parte do nome ou do tipo de energia. O Buzi tem meio sol encaixado no B. A Companhia Solar do Chokwé usa uma estrela de linhas finas. A Termoelétrica do Chokwé é construída com barras verticais. A EnerManica e a EnerNamialo partilham formas inclinadas.</p><p>O verde e o azul da Green Venture ligam as cinco marcas. Na termoelétrica, o roxo ganha mais peso.</p></div>
   </div>
 </div>
 
@@ -320,7 +323,7 @@ body.lbox-aberta{overflow:hidden}
       <div class="pc a43"><img src="imagens/GV_Mockup_EnerManica.jpg" alt="Aplicação — EnerManica"></div>
       <div class="pc a43"><img src="imagens/GV_Mockup_EnerNamialo.jpg" alt="Aplicação — EnerNamialo"></div>
     </div>
-    <div class="cap">Estacionário e aplicações, o sistema aplicado marca a marca</div>
+    <div class="cap">Cartões, envelopes e papel de carta de cada marca</div>
   </div>
 </section>
 
@@ -329,23 +332,23 @@ body.lbox-aberta{overflow:hidden}
 
 <section class="closing">
   <div class="wrap rv">
-    <span class="mono"><span class="aqui">●</span> O que ficou</span>
-    <p>Cinco marcas prontas a arrancar num mercado onde ainda ninguém as conhece. O sistema foi feito a pensar nisso, para aguentar o que vier a seguir.</p>
+    <span class="mono"><span class="aqui">●</span> Resultado</span>
+    <p>Entreguei cinco logótipos, com cartões, envelopes e papel de carta para cada empresa.</p>
   </div>
 </section>
 
 <div class="wrap">
   <div class="nextnav">
     <a href="annual-meeting.html">← Annual Meeting</a>
-    <a href="palma.html" style="text-align:right">
+    <a href="buildme.html" style="text-align:right">
       <span class="mono" style="display:block;margin-bottom:6px">Projeto seguinte</span>
-      <span class="next">Palma →</span>
+      <span class="next">Build ME →</span>
     </a>
   </div>
 
 <footer>
   <div class="wrap row">
-    <span class="mono"><span class="bull">●</span> João Barbosa — Porto, Portugal</span>
+    <span class="mono"><span class="bull">●</span> João Barbosa · Porto, Portugal</span>
     <span class="mono">Marketing Designer</span>
   </div>
 </footer>
@@ -381,6 +384,7 @@ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3*
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';

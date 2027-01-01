@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>João Barbosa — Marketing Designer</title>
-  <meta name="description" content="Portfolio de João Barbosa, Marketing Designer no Porto: design gráfico, vídeo, web e redes sociais.">
+<title>João Barbosa, Marketing Designer no Porto</title>
+  <meta name="description" content="Identidade visual, eventos, vídeo e web. Projetos para energia, eventos e pequenos negócios.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -53,7 +53,7 @@ img{display:block;max-width:100%}
 .pill:hover{background:#fff;color:var(--ink)!important}
 .bar.scrolled .pill{border-color:var(--accent);color:var(--accent)!important}
 .bar.scrolled .pill:hover{background:var(--accent);color:#fff!important}
-.langtog{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:rgba(255,255,255,.75)}
+.langtog{display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap;font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.06em;cursor:pointer;background:none;border:none;color:rgba(255,255,255,.75)}
 .bar.scrolled .langtog{color:var(--slate)}
 .langtog b{color:#fff}.bar.scrolled .langtog b{color:var(--ink)}
 .burger{display:none;background:none;border:none;font-size:20px;color:#fff;cursor:pointer}
@@ -148,18 +148,13 @@ footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .intro-cta:hover{background:var(--accent);color:#fff}
 
 /* mini-intro com vídeo 360 */
-.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.intro-grid{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
 .intro-left .intro-text{max-width:30ch}
-.portrait{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:none;background:#0f1420;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.portrait .spin{position:absolute;inset:-30%;background:conic-gradient(from 0deg,#2d4a6e,#6d5f86,#c78a6d,#43607f,#2d4a6e);opacity:.5;filter:blur(24px)}
-.portrait .pgrain{position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.portrait .plab{position:relative;z-index:2;font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.75);text-align:center;line-height:2;text-transform:uppercase}
 @media(max-width:820px){
   .intro-grid{grid-template-columns:1fr;gap:32px}
   .intro-right{order:1}
   .intro-left{order:2}
   .intro-left .intro-text{max-width:none}
-  .portrait{max-width:360px;margin:0 auto;aspect-ratio:3/4}
 }
 
 
@@ -364,7 +359,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== ALVOS DE TOQUE: mínimo 44px ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts{min-height:44px;display:inline-flex;align-items:center}
@@ -383,7 +378,7 @@ body.lbox-aberta{overflow:hidden}
 /* ===== AUDITORIA MOBILE: alvos de toque e legibilidade ===== */
 @media(max-width:860px){
   .bar .logo{display:inline-flex;align-items:center;min-height:44px}
-  .langtog{min-height:44px;min-width:52px;padding:0 8px}
+  .langtog{min-height:44px;min-width:52px;padding:0 8px;justify-content:center}
   .burger{width:44px;height:44px}
   .nextnav a{display:inline-flex;align-items:center;min-height:44px}
   .go,.gbtn,.seemore a,.verposts,.pill{min-height:44px;display:inline-flex;align-items:center}
@@ -591,6 +586,8 @@ body.lbox-aberta{overflow:hidden}
 .visor .info h4{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:#fff;font-size:1.3rem}
 .visor .info p{color:rgba(255,255,255,.66);font-size:.95rem;margin-top:6px;max-width:52ch}
 .visor .info .cnt{font-family:"Space Mono",monospace;font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.5);margin-top:10px}
+.visor .vlink{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:0 20px;border:1px solid rgba(255,255,255,.4);border-radius:999px;color:#fff;font-family:"Space Mono",monospace;font-size:12px;text-decoration:none}
+.visor .vlink:hover{background:#fff;color:var(--dark)}
 .visor .vnav{position:absolute;top:50%;left:0;right:0;transform:translateY(-50%);
   display:flex;justify-content:space-between;pointer-events:none;padding:0 -8px}
 .visor .vnav button{pointer-events:auto;width:54px;height:54px;border-radius:50%;
@@ -614,6 +611,46 @@ body.visor-aberto{overflow:hidden}
   .visor .info p{font-size:.88rem}
 }
 @media(prefers-reduced-motion:reduce){.visor,.visor img{transition:none}}
+
+
+
+
+
+/* ===== PROJETOS: imagem limpa, texto por baixo ===== */
+.pj{display:grid;grid-template-columns:repeat(12,1fr);gap:48px 20px}
+.pj a{display:flex;flex-direction:column;min-width:0}
+.pj .q{position:relative;height:clamp(300px,33vw,430px);border-radius:var(--r);overflow:hidden;background:#fff}
+.pj .q>img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.pj a:hover .q>img{transform:scale(1.025)}
+.pj .t{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:14px}
+.pj h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.5rem;line-height:1.1;letter-spacing:-.01em}
+.pj a:hover h3{color:var(--accent)}
+.pj .t .mono{text-align:right}
+.pj .s8{grid-column:span 8}.pj .s4{grid-column:span 4}.pj .s6{grid-column:span 6}
+.pj .alto img{object-position:50% 6%}
+.pj .care img{object-fit:contain;padding:3%}
+.pj .gv{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.gvp{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding:26px 8% 10px}
+.gvp img{grid-area:1/1;width:min(100%,var(--w));max-height:88%;object-fit:contain;opacity:0;transition:opacity .45s}
+.gvp img.on{opacity:1}
+.gvs{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.gvs span{height:84px;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center;padding:20px 12px;position:relative}
+.gvs span+span{border-left:1px solid var(--line)}
+.gvs img{width:auto;height:var(--h,100%);max-width:78%;object-fit:contain;opacity:.4;transition:opacity .3s}
+.gvs .on img{opacity:1}
+.gvs span::after{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.gvs .on::after{transform:none}
+.pj .s12{grid-column:1/-1}.pj .s12 .q{height:auto;aspect-ratio:1440/640}.pj .s12 img{object-position:0 50%}
+.pj-all{margin-top:52px}
+@media(max-width:820px){
+  .pj{grid-template-columns:1fr 1fr;gap:34px 14px}
+  .pj .s8{grid-column:1/-1}.pj .s4,.pj .s6{grid-column:span 1}
+  .pj .q{height:auto;aspect-ratio:1}.pj .s8 .q{aspect-ratio:5/4}
+  .pj .t{display:block;margin-top:11px}.pj .t .mono{display:block;text-align:left;margin-top:5px;font-size:11px;letter-spacing:.02em;text-transform:none}
+  .pj h3{font-size:1.2rem}.pj .s8 h3{font-size:1.5rem}
+  .pj .s12 .q{aspect-ratio:5/4}.pj .s12 h3{font-size:1.5rem}
+  .gvs span{height:62px;padding:15px 6px}.pj-all{margin-top:40px}
+}
 </style>
 </head>
 <body class="grain">
@@ -622,23 +659,22 @@ body.visor-aberto{overflow:hidden}
   <div class="row">
     <a href="index.html" class="logo" title="Voltar ao início">JOÃO_BARBOSA<b>●</b></a>
     <nav>
-      <a href="index.html" class="link">Home</a>
+      <a href="index.html" class="link">Início</a>
       <a href="indice.html" class="link">Projetos</a>
       <a href="sobre.html" class="link">Sobre</a>
-      <button class="langtog"><b>PT</b>/EN</button>
-      <a href="#" class="pill">Contacto ↗</a>
+      <a href="#contacto" class="pill">Contacto ↗</a>
+      <a class="langtog" href="en/index.html" hreflang="en" lang="en" aria-label="English version"><b>PT</b>/EN</a>
       <button class="burger" aria-label="Menu" aria-expanded="false"><span class="bl"></span><span class="bl"></span><span class="bl"></span></button>
     </nav>
   </div>
 </header>
 
 <nav class="mnav" id="mnav">
-  <a href="index.html" class="aqui">Home</a>
+  <a href="index.html" class="aqui">Início</a>
   <a href="indice.html">Projetos</a>
   <a href="sobre.html">Sobre</a>
   <a href="index.html#contacto">Contacto</a>
   <div class="mfoot">
-    <span class="mono">PT / EN</span>
     <span class="mono">Porto, Portugal</span>
   </div>
 </nav>
@@ -662,80 +698,33 @@ body.visor-aberto{overflow:hidden}
   <div class="hero-content">
     <div class="inner">
       <div class="meta">
-        <span class="mono"><span class="bull" style="color:#8fb0d8">●</span> Porto, Portugal — Marketing Designer</span>
+        <span class="mono"><span class="bull" style="color:#8fb0d8">●</span> Porto, Portugal · Marketing Designer</span>
       </div>
       <h1>João<br><span class="l2">Barbosa</span></h1>
-      <p class="lead">Do design gráfico à edição de vídeo, do web design às redes sociais, e com a máquina fotográfica ou o drone na mão quando é preciso.</p>
+      <p class="lead">Faço identidade visual, eventos, impressos, vídeo e web.</p>
       <div class="disc">
         <span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>After Effects</span><span>Premiere Pro</span><span>Blender</span><span>Figma</span><span>Lightroom</span>
       </div>
     </div>
   </div>
-  <div class="hint"><span class="mono">↓ faz scroll para ver mais</span></div>
+  <div class="hint"><span class="mono">↓ desce para ver mais</span></div>
 </section>
 
 <section class="projects">
   <div class="wrap">
     <div class="sec-head rv">
       <h2>Projetos</h2>
-      <span class="mono">Quatro em destaque</span>
     </div>
-
-    <div class="pgrelha rv">
-      <a href="annual-meeting.html" class="pcard big">
-        <div class="im" style="background-image:url(imagens/AN_foto_8.jpg)"></div>
-        <div class="txt">
-          <span class="tg">Nº001 · Identidade de evento</span>
-          <h3>Annual Meeting</h3>
-          <p class="ds">Um encontro que muda de país todos os anos. Sistema completo, do gradiente animado à landing page.</p>
-          <span class="go2">Ver projeto ↗</span>
-        </div>
-      </a>
-      <div class="pcol">
-        <a href="buildme.html" class="pcard sm">
-          <div class="im" style="background-image:url(imagens/BuildMe_stickers.jpg)"></div>
-          <div class="txt">
-            <span class="tg">Nº002 · Identidade e kit</span>
-            <h3>Build ME</h3>
-          </div>
-        </a>
-        <a href="cjr-care.html" class="pcard sm">
-          <div class="im" style="background-image:url(imagens/Care_logo.jpg)"></div>
-          <div class="txt">
-            <span class="tg">Nº003 · Naming e identidade</span>
-            <h3>CJR Care</h3>
-          </div>
-        </a>
-      </div>
+    <div class="pj rv">
+      <a href="annual-meeting.html" class="s8"><div class="q "><img src="imagens/AN_foto_8.jpg" alt="Palco do Annual Meeting" loading="lazy"></div><div class="t"><h3>Annual Meeting</h3><span class="mono">Identidade de evento</span></div></a>
+      <a href="palma.html" class="s4"><div class="q alto"><img src="imagens/Palma_img2_real.jpeg" alt="Logótipo Palma na parede da loja" loading="lazy"></div><div class="t"><h3>Palma</h3><span class="mono">Identidade</span></div></a>
+      <a href="buildme.html" class="s4"><div class="q "><img src="imagens/BuildMe_kit_inicio.jpg" alt="Kit Build ME: saco, caderno, caneta, stickers e credencial" loading="lazy"></div><div class="t"><h3>Build ME</h3><span class="mono">Identidade e kit</span></div></a>
+      <a href="green-venture.html" class="s8"><div class="q gv"><div class="gvp"><img src="imagens/GV_Logo_Buzi-Companhia-solar.svg" alt="Central Solar do Buzi" style="--w:400px" class=on><img src="imagens/GV_Logo_Companhia-Solar-Chokwe.svg" alt="Companhia Solar do Chokwé" style="--w:400px"><img src="imagens/GV_Logo_Termoeletrica-Chokwe.svg" alt="Central Termoelétrica do Chokwé" style="--w:520px"><img src="imagens/GV_Logo_EnerManica.svg" alt="EnerManica" style="--w:600px"><img src="imagens/GV_Logo_EnerNamialo.svg" alt="EnerNamialo" style="--w:480px"></div><div class="gvs"><span class=on><img src="imagens/GV_Simbolo_Buzi.svg" alt="" style="--h:100%"></span><span><img src="imagens/GV_Simbolo_Chokwe-solar.svg" alt="" style="--h:100%"></span><span><img src="imagens/GV_Simbolo_Chokwe-termo.svg" alt="" style="--h:100%"></span><span><img src="imagens/GV_Simbolo_EnerManica.svg" alt="" style="--h:50%"></span><span><img src="imagens/GV_Simbolo_EnerNamialo.svg" alt="" style="--h:84%"></span></div></div><div class="t"><h3>Green Venture</h3><span class="mono">Cinco marcas de energia</span></div></a>
+      <a href="cjr-care.html" class="s6"><div class="q care"><img src="imagens/Care_logo_construcao.jpg" alt="Os três corações do símbolo CJR Care" loading="lazy"></div><div class="t"><h3>CJR Care</h3><span class="mono">Nome, logótipo e site</span></div></a>
+      <a href="gv-summit.html" class="s6"><div class="q "><img src="imagens/GV_Summit_Caixas.jpg" alt="Caixas empilháveis do GV Summit" loading="lazy"></div><div class="t"><h3>GV Summit</h3><span class="mono">Evento e espaço</span></div></a>
+      <a href="intranet.html" class="s12"><div class="q"><img src="imagens/Intranet_abertura.jpg" alt="Abertura da intranet" loading="lazy"></div><div class="t"><h3>Intranet</h3><span class="mono">Redesign em SharePoint</span></div></a>
     </div>
-
-    <div class="pgrelha inv rv">
-      <div class="pcol">
-        <a href="palma.html" class="pcard sm">
-          <div class="im" style="background-image:url(imagens/Palma_img_destaque.jpg)"></div>
-          <div class="txt">
-            <span class="tg">Identidade</span>
-            <h3>Palma</h3>
-          </div>
-        </a>
-        <a href="indice.html" class="pcard sm" style="background:var(--dark)">
-          <div class="txt" style="background:none;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
-            <h3 style="font-size:1.4rem">Todos os projetos</h3>
-            <span class="tg" style="margin-top:8px;color:var(--dark-slate)">Ver os sete ↗</span>
-          </div>
-        </a>
-      </div>
-      <a href="green-venture.html" class="pcard big" id="gvcard" style="background:linear-gradient(135deg,#38D430 0%,#0097CE 55%,#2F1E4F 100%)">
-        <div class="marcas" id="gvmarcas"><div class="mk"><div class="cx"><img src="imagens/GV_Logo_Buzi-Companhia-solar.svg" alt="Central Solar do Buzi"></div></div><div class="mk"><div class="cx"><img src="imagens/GV_Logo_Companhia-Solar-Chokwe.svg" alt="Companhia Solar do Chokwé"></div></div><div class="mk"><div class="cx"><img src="imagens/GV_Logo_Termoeletrica-Chokwe.svg" alt="Central Termoelétrica do Chokwé"></div></div><div class="mk"><div class="cx"><img src="imagens/Logo-EnerManica.png" alt="EnerManica"></div></div><div class="mk"><div class="cx"><img src="imagens/EnerNamialo.png" alt="EnerNamialo"></div></div></div>
-        <div class="mdots" id="gvdots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
-        <div class="txt">
-          <span class="tg">Nº004 · Sistema de marca</span>
-          <h3>Green Venture</h3>
-          <p class="ds">Cinco marcas para cinco empresas em Moçambique, lidas como família.</p>
-          <span class="go2">Ver projeto ↗</span>
-        </div>
-      </a>
-    </div>
+    <a href="indice.html" class="intro-cta pj-all rv">Todos os projetos ↗</a>
   </div>
 </section>
 
@@ -743,15 +732,8 @@ body.visor-aberto{overflow:hidden}
   <div class="wrap intro-grid">
     <div class="intro-left">
       <span class="mono rv"><span class="bull">●</span> Quem sou</span>
-      <p class="intro-text rv">Sou o João, Marketing Designer no Porto. Gosto da diversidade: web, vídeo, redes, e de fugir ao óbvio para fazer uma marca destacar-se.</p>
-      <a href="sobre.html" class="intro-cta rv">Ver mais ↗</a>
-    </div>
-    <div class="intro-right rv">
-      <div class="portrait" id="portrait">
-        <div class="spin"></div>
-        <div class="pgrain"></div>
-        <span class="plab">VÍDEO 360 · MEIO CORPO<br>› substituir pelo teu .mp4<br>roda sozinho · acelera ao passar o rato</span>
-      </div>
+      <p class="intro-text rv">Sou o João, Marketing Designer no Porto. Trabalho sobretudo em identidade visual e eventos, e faço também vídeo, web e redes sociais.</p>
+      <a href="sobre.html" class="intro-cta rv">Sobre mim ↗</a>
     </div>
   </div>
 </section>
@@ -759,27 +741,27 @@ body.visor-aberto{overflow:hidden}
 <section class="reel">
   <div class="wrap head rv">
     <h2>Um pouco de tudo</h2>
-    <a href="indice.html#posts" class="verposts">
+    <a href="indice.html" class="verposts">
       <span class="pts"><i></i><i></i><i></i></span>
-      <span class="lb">Ver todos os posts</span>
+      <span class="lb">Ver todos os projetos</span>
       <span class="bola"><span>↗</span></span>
     </a>
   </div>
   <div class="track-wrap"><div class="slider" id="slider">
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_luma_1.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_luma_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Luma</h4><p>Logótipo e campanha de abertura para uma make-up artist.</p></div></div><div class="cap">Identidade · Luma</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_luma_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_luma_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Luma</h4><p>Logótipo e campanha de abertura para uma make-up artist.</p></div></div><div class="cap">Identidade · Luma</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Care_logo.jpg)"></div><div class="sl" style="background-image:url(imagens/Care_logo_construcao.jpg)"></div><div class="sl" style="background-image:url(imagens/Care_social-media-post.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>CJR Care</h4><p>Naming, logótipo e aplicações.</p><a href="cjr-care.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Identidade · CJR Care</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_emote_1.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_emote_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Emotê Studio</h4><p>Logótipo e sinalética em acrílico dourado.</p></div></div><div class="cap">Identidade · Emotê Studio</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_9.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_10.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_11.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>Annual Meeting</h4><p>Badges, roll-up e detalhes no local.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · Annual Meeting</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/GV_Summit_Cracha.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_lanyard.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_Polo.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>GV Summit</h4><p>Crachás, lanyard e polo.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · GV Summit</div></div>
-    <div class="slide" tabindex="0"><div class="ph" style="background-image:url(imagens/GV_Summit_Caixas.jpg)"><div class="sov"><span class="tg">Espaço</span><h4>Caixas</h4><p>Suporte de informação que substituiu os roll-ups.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Espaço · Caixas</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_emote_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_emote_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Emotê Studio</h4><p>Logótipo e sinalética em acrílico dourado.</p></div></div><div class="cap">Identidade · Emotê Studio</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_9.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_10.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_11.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>Annual Meeting</h4><p>Credenciais e agenda no local.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · Annual Meeting</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/GV_Summit_Cracha_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_lanyard.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_Polo.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>GV Summit</h4><p>Crachás, credencial e polo.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · GV Summit</div></div>
+    <div class="slide" tabindex="0"><div class="ph" style="background-image:url(imagens/GV_Summit_Caixas.jpg)"><div class="sov"><span class="tg">Espaço</span><h4>Caixas</h4><p>Caixas empilháveis com informação em várias faces.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Espaço · Caixas</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Palma_Mockup_Precario.jpg)"></div><div class="sl" style="background-image:url(imagens/Palma_Mockup_cartao.png)"></div><div class="sl" style="background-image:url(imagens/Palma_Mockup_voucher.png)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Impressos</span><h4>Palma</h4><p>Preçário, cartão e voucher.</p><a href="palma.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Impressos · Palma</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_landing-page_13.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_print_detalhe-landing-page_14.png)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Web</span><h4>Landing page</h4><p>Programa e oradores do encontro anual.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Web · Landing page</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_luma_1.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_luma_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Luma</h4><p>Logótipo e campanha de abertura para uma make-up artist.</p></div></div><div class="cap">Identidade · Luma</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_luma_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_luma_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Luma</h4><p>Logótipo e campanha de abertura para uma make-up artist.</p></div></div><div class="cap">Identidade · Luma</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Care_logo.jpg)"></div><div class="sl" style="background-image:url(imagens/Care_logo_construcao.jpg)"></div><div class="sl" style="background-image:url(imagens/Care_social-media-post.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>CJR Care</h4><p>Naming, logótipo e aplicações.</p><a href="cjr-care.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Identidade · CJR Care</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_emote_1.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_emote_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Emotê Studio</h4><p>Logótipo e sinalética em acrílico dourado.</p></div></div><div class="cap">Identidade · Emotê Studio</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_9.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_10.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_11.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>Annual Meeting</h4><p>Badges, roll-up e detalhes no local.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · Annual Meeting</div></div>
-    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/GV_Summit_Cracha.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_lanyard.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_Polo.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>GV Summit</h4><p>Crachás, lanyard e polo.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · GV Summit</div></div>
-    <div class="slide" tabindex="0"><div class="ph" style="background-image:url(imagens/GV_Summit_Caixas.jpg)"><div class="sov"><span class="tg">Espaço</span><h4>Caixas</h4><p>Suporte de informação que substituiu os roll-ups.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Espaço · Caixas</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Solto_emote_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/Solto_emote_2.jpg)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Identidade</span><h4>Emotê Studio</h4><p>Logótipo e sinalética em acrílico dourado.</p></div></div><div class="cap">Identidade · Emotê Studio</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_9.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_10.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_foto_11.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>Annual Meeting</h4><p>Credenciais e agenda no local.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · Annual Meeting</div></div>
+    <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/GV_Summit_Cracha_vertical.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_lanyard.jpg)"></div><div class="sl" style="background-image:url(imagens/GV_Summit_Polo.jpg)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Evento</span><h4>GV Summit</h4><p>Crachás, credencial e polo.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Evento · GV Summit</div></div>
+    <div class="slide" tabindex="0"><div class="ph" style="background-image:url(imagens/GV_Summit_Caixas.jpg)"><div class="sov"><span class="tg">Espaço</span><h4>Caixas</h4><p>Caixas empilháveis com informação em várias faces.</p><a href="gv-summit.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Espaço · Caixas</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/Palma_Mockup_Precario.jpg)"></div><div class="sl" style="background-image:url(imagens/Palma_Mockup_cartao.png)"></div><div class="sl" style="background-image:url(imagens/Palma_Mockup_voucher.png)"></div></div><span class="conta">1/3</span><div class="dots"><i class="on"></i><i class=""></i><i class=""></i></div><div class="sov"><span class="tg">Impressos</span><h4>Palma</h4><p>Preçário, cartão e voucher.</p><a href="palma.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Impressos · Palma</div></div>
     <div class="slide" tabindex="0" data-car><div class="ph"><div class="car"><div class="sl" style="background-image:url(imagens/AN_foto_landing-page_13.jpg)"></div><div class="sl" style="background-image:url(imagens/AN_print_detalhe-landing-page_14.png)"></div></div><span class="conta">1/2</span><div class="dots"><i class="on"></i><i class=""></i></div><div class="sov"><span class="tg">Web</span><h4>Landing page</h4><p>Programa e oradores do encontro anual.</p><a href="annual-meeting.html" class="gbtn">Ver projeto ↗</a></div></div><div class="cap">Web · Landing page</div></div>
   </div></div>
@@ -794,10 +776,6 @@ body.visor-aberto{overflow:hidden}
   <div class="wrap">
     <span class="mono rv"><span class="bull">●</span> Contacto</span>
     <div class="clist rv" style="margin-top:34px">
-      <a href="mailto:EMAIL@SUBSTITUIR.pt">
-        <span class="lb">Email</span>
-        <span class="vl">[o teu email] <span>↗</span></span>
-      </a>
       <a href="https://www.linkedin.com/in/joao-barbosa-0b176a158/" target="_blank" rel="noopener">
         <span class="lb">LinkedIn</span>
         <span class="vl">O meu perfil <span>↗</span></span>
@@ -808,7 +786,7 @@ body.visor-aberto{overflow:hidden}
 
 <footer>
   <div class="wrap row">
-    <span class="mono"><span class="bull">●</span> João Barbosa — Porto, Portugal</span>
+    <span class="mono"><span class="bull">●</span> João Barbosa · Porto, Portugal</span>
     <span class="mono">Marketing Designer</span>
   </div>
 </footer>
@@ -818,7 +796,7 @@ body.visor-aberto{overflow:hidden}
     <button class="xfechar" aria-label="Fechar">✕</button>
     <img id="visor-img" alt="">
     <div class="vnav"><button id="v-prev" aria-label="Anterior">‹</button><button id="v-next" aria-label="Seguinte">›</button></div>
-    <div class="info"><h4 id="visor-tit"></h4><p id="visor-desc"></p><div class="cnt" id="visor-cnt"></div></div>
+    <div class="info"><h4 id="visor-tit"></h4><p id="visor-desc"></p><div class="cnt" id="visor-cnt"></div><a class="vlink" id="visor-link">Ver projeto ↗</a></div>
 
 <script>
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
@@ -836,32 +814,45 @@ hero.addEventListener('mousemove',e=>{
 // sem rato (mobile/touch): onda automática
 if(window.matchMedia('(hover:none)').matches){hero.classList.add('nomouse')}
 
-// vídeo 360 — roda e acelera ao passar o rato (no site real: video.playbackRate)
-const portrait=document.getElementById('portrait');
-if(portrait){
-  const spin=portrait.querySelector('.spin');
-  let ang=0,spd=0.25,target=0.25;
-  portrait.addEventListener('mouseenter',()=>target=2.2);
-  portrait.addEventListener('mouseleave',()=>target=0.25);
-  (function loop(){spd+=(target-spd)*0.05;ang+=spd;if(spin)spin.style.transform='rotate('+ang+'deg)';requestAnimationFrame(loop);})();
-}
-
 /* faixa: setas para avançar à mão */
 (function(){
   const sl=document.getElementById('slider');
   if(!sl) return;
   const prev=document.getElementById('rprev'), next=document.getElementById('rnext');
-  let x=0;
   const passo=316; // largura do slide + gap
-  const limite=()=>sl.scrollWidth/2;
-  function mover(d){
-    sl.classList.add('manual');
-    x=Math.max(Math.min(x+d*passo,0),-limite());
-    sl.style.transform='translateX('+x+'px)';
-    sl.style.transition='transform .5s cubic-bezier(.22,.7,.2,1)';
+  const metade=()=>(sl.scrollWidth+16)/2;
+  const atual=()=>new DOMMatrix(getComputedStyle(sl).transform).m41;
+  let x=0;
+  function por(v,anima){
+    sl.style.transition=anima?'transform .5s cubic-bezier(.22,.7,.2,1)':'none';
+    sl.style.transform='translateX('+v+'px)';
+    x=v;
   }
+  // passa a modo manual a partir do sítio onde a faixa está
+  function pegar(){ const v=atual(); sl.classList.add('manual'); por(v,false); }
+  // a faixa tem as peças em duplicado: salta meia volta sem se notar
+  function volta(d){
+    if(d<0 && x+d<-metade()) por(x+metade(),false);
+    if(d>0 && x+d>0) por(x-metade(),false);
+    sl.getBoundingClientRect();
+  }
+  function mover(d){ pegar(); volta(d*passo); por(x+d*passo,true); }
   next.addEventListener('click',()=>mover(-1));
   prev.addEventListener('click',()=>mover(1));
+  // arrastar com o dedo
+  let tx=null, ty=0, dir=null, ini=0;
+  sl.addEventListener('touchstart',e=>{ tx=e.touches[0].clientX; ty=e.touches[0].clientY; dir=null; },{passive:true});
+  sl.addEventListener('touchmove',e=>{
+    if(tx===null) return;
+    const dx=e.touches[0].clientX-tx, dy=e.touches[0].clientY-ty;
+    if(!dir){
+      if(Math.max(Math.abs(dx),Math.abs(dy))<8) return;
+      dir=Math.abs(dx)>Math.abs(dy)?'h':'v';
+      if(dir==='h'){ pegar(); volta(dx); ini=x-dx; }
+    }
+    if(dir==='h'){ e.preventDefault(); por(ini+dx,false); }
+  },{passive:false});
+  sl.addEventListener('touchend',()=>{ tx=null; },{passive:true});
 })();
 
 /* menu mobile */
@@ -923,6 +914,7 @@ if(portrait){
 /* faixa: clicar numa peça abre o visor; navegar acontece lá */
 (function(){
   const v=document.getElementById('visor'); if(!v) return;
+  document.body.appendChild(v); // acima do cabeçalho
   const im=document.getElementById('visor-img'), tt=document.getElementById('visor-tit'),
         ds=document.getElementById('visor-desc'), ct=document.getElementById('visor-cnt'),
         prev=document.getElementById('v-prev'), next=document.getElementById('v-next');
@@ -942,6 +934,8 @@ if(portrait){
     titulo = sov?.querySelector('h4')?.textContent || '';
     desc = sov?.querySelector('p')?.textContent || '';
     tt.textContent=titulo; ds.textContent=desc;
+    const ir=sov?.querySelector('.gbtn')?.getAttribute('href'), lk=document.getElementById('visor-link');
+    lk.style.display=ir?'':'none'; if(ir) lk.href=ir;
     i=0; mostra();
     v.classList.add('on'); document.body.classList.add('visor-aberto');
   };
@@ -983,6 +977,7 @@ if(portrait){
 (function(){
   const cx=document.getElementById('lbox');
   if(!cx) return;
+  document.body.appendChild(cx); // acima do cabeçalho
   const im=document.getElementById('lbox-img'), vd=document.getElementById('lbox-video'), cap=document.getElementById('lbox-cap');
   const abrir=(el)=>{
     const eVideo = el.tagName==='VIDEO';
@@ -1004,5 +999,17 @@ if(portrait){
 </script>
   </div>
 </div>
+<script>
+/* Green Venture: os cinco logótipos, um a um */
+(function(){
+  const g=[...document.querySelectorAll('.gvp img')],s=[...document.querySelectorAll('.gvs span')],box=document.querySelector('.pj .gv');
+  let i=0,t,vis=false;
+  const go=k=>{i=k;g.forEach((e,j)=>e.classList.toggle('on',j===k));s.forEach((e,j)=>e.classList.toggle('on',j===k))};
+  const play=()=>{clearInterval(t);if(vis&&!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(()=>go((i+1)%g.length),2600)};
+  s.forEach((e,k)=>{e.addEventListener('mouseenter',()=>{clearInterval(t);go(k)})});
+  box.addEventListener('mouseleave',play);
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;play()}).observe(box);
+})();
+</script>
 </body>
 </html>
